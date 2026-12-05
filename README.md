@@ -7,7 +7,7 @@ identity data are stored** — logs contain timestamps and numbers only.
 
 ## 1. Folder layout
 ```
-invigilation/
+Face-Position-Monitoring/
 ├── face_detector.py        # prototype + eval protocol + log-only recording mode
 ├── replay_sweep.py         # offline replay + threshold (tau / fraction) sweep
 ├── replay_upna.py          # rule-level replay on UPNA ground truth (LOOCV)
