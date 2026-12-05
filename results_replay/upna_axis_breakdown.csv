@@ -1,0 +1,7 @@
+axis,n_episodes,n_detected,detection_rate,delay_s,false_warn_per_min
+tx,16,14,0.875,0.27857142857142864,0.0
+yaw,20,0,0.0,,1.4634146341463414
+ty,0,0,,,0.0
+tz,0,0,,,0.0
+roll,0,0,,,3.28367284889024
+pitch,0,0,,,0.0

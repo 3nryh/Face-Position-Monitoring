@@ -1,0 +1,2 @@
+TP,FN,FP,TN,trials_with_warning,trials_without_warning,sensitivity,specificity,precision,F1,accuracy,sens_wilson_low,sens_wilson_high,spec_wilson_low,spec_wilson_high,sens_boot_low,sens_boot_high,spec_boot_low,spec_boot_high,median_detection_delay_s,trials_with_carryover
+15,0,2,4,17,4,,,,,,,,,,,,,,1.9660000000000082,10

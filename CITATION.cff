@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Face-Position Monitoring for Webcam Exam Supervision"
+type: software
+authors:
+  - family-names: Basorun
+    given-names: Henry Tolulope
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0006-5058-830X"
+license: MIT
+version: 1.1.0
+date-released: "2026-12-05"
+keywords:
+  - exam invigilation
+  - face detection
+  - webcam
+  - threshold analysis
+  - UPNA head pose
+  - Boston University head tracking
+  - turn-cue analysis
+  - reproducibility
+references:
+  - type: dataset
+    title: "Head Pose Database UPNA"
+    authors:
+      - name: "UPNA (Public University of Navarre)"
+    notes: >-
+      Research-only head-pose dataset used for the detector baseline and
+      rule-level replay. Not redistributed with this software; obtain it from
+      the original source. Ground-truth columns: Tx Ty Tz Roll Yaw Pitch
+      (translations in mm, rotations in degrees).
+  - type: dataset
+    title: "Boston University Head Tracking Database"
+    authors:
+      - family-names: La Cascia
+        given-names: M.
+      - family-names: Sclaroff
+        given-names: S.
+      - family-names: Athitsos
+        given-names: V.
+    notes: >-
+      Research-only head-tracking dataset used for the frozen-threshold check.
+      Not redistributed with this software; obtain it from the original source.
+      Ground-truth layout: frame tx ty tz rx ry rz (rotations in degrees).

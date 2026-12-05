@@ -1,0 +1,2 @@
+frames,proc_ms_mean,proc_ms_sd,proc_ms_median,proc_ms_p95,e2e_ms_mean,e2e_ms_median,e2e_ms_p95,fps_mean,cpu_pct_mean,cpu_pct_max,rss_mb_mean,rss_mb_max
+8721,26.45829377364981,7.040751807191909,24.47,38.96,33.001821287306726,32.5,43.47899999999999,26.923088163013972,309.90591715976336,495.3,215.39704142011828,216.3

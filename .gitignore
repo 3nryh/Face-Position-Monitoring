@@ -1,0 +1,33 @@
+# Local dataset (contains faces) — never commit or archive to Zenodo
+data/
+*.zip
+
+# Model binaries are downloaded (see README), not committed
+models/*.caffemodel
+models/*.pb
+models/*.pbtxt
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+
+# Scratch output
+results_test/
+
+# Per-frame UPNA sample embeds third-party ground truth (box + dx + yaw).
+# Publish only the aggregate tables/figures in results_dataset/, never this file.
+results_dataset/dataset_frames.csv
+
+# Per-frame BU sample embeds third-party ground truth; aggregate tables only.
+results_bu/bu_frames.csv
+
+# Session logs: keep only the author's single-user demonstration sessions;
+# any other participant logs (friends, future runs) stay out of the repo.
+logs/*
+!logs/eval_author_*.csv
+!logs/record_author_*.csv

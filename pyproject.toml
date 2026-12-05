@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invigilation"
+version = "1.1.0"
+description = "Face-Position Monitoring for Webcam Exam Supervision: zero-training, no-retention webcam monitoring with offline threshold replay, UPNA/BU benchmarks and turn-cue analysis"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "opencv-python==4.14.0.94",
+    "numpy==2.4.6",
+    "Flask==3.1.3",
+    "psutil==7.2.2",
+    "pandas==3.1.1",
+    "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[tool.setuptools]
+py-modules = ["face_detector", "analyze_results", "replay_sweep",
+              "make_results", "benchmark_dataset", "benchmark_bu",
+              "replay_upna", "turn_cues", "dataset_manifest"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+# E501 long lines, E702 semicolons and E731 lambdas are the project's style.
+ignore = ["E501", "E702", "E731"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,23 @@
+{
+  "title": "Face-Position Monitoring for Webcam Exam Supervision",
+  "description": "A Flask + OpenCV DNN prototype that calibrates a horizontal face-displacement rule and evaluates which candidate behaviours it flags. Includes a log-only recording mode (raw per-frame dx, box, face width, confidence, timestamp), an offline replay/threshold-sweep script, rule-level replay on the UPNA head-pose dataset (episode scoring, per-axis breakdown, subject-level bootstrap, frozen threshold applied to BU), an offline turn-cue analysis (turn-vs-lean primary, turn-vs-rest sanity check), analysis tables/figures, a dataset SHA-256 manifest, and unit tests on synthetic data. The live demonstration is single-author; no frames or identity data are stored and logs contain timestamps and numbers only. External datasets (UPNA, Boston University) are research-only and never redistributed.",
+  "license": "mit",
+  "upload_type": "software",
+  "keywords": [
+    "exam invigilation",
+    "face detection",
+    "webcam",
+    "threshold analysis",
+    "UPNA head pose",
+    "Boston University head tracking",
+    "turn-cue analysis",
+    "reproducibility"
+  ],
+  "creators": [
+    {
+      "name": "Basorun, Henry Tolulope",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0006-5058-830X"
+    }
+  ]
+}
